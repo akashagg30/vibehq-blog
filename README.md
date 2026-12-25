@@ -5,6 +5,8 @@ Generated: August 23, 2026
 
 Location: `~/akash/content/ai-tools/`
 
+**25 December 2026: articles corrected and `site/` rebuilt.** Nobody tested the tools: do not write "we tested". Prices in 01, 02, 03, 06 and 10 were read on the vendors' pages where the note under the title names the vendor; every other price is from August 2026 and unchecked.
+
 ## Article Summary
 
 | # | Filename | Topic | Body words |

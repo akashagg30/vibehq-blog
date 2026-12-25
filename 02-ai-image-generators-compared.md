@@ -7,6 +7,8 @@ date: 2026-08-23
 
 # AI Image Generators Compared: DALL-E vs Midjourney 2026
 
+*ChatGPT prices: read on OpenAI's page for India on 25 December 2026. All other prices are from August 2026 and have not been checked since; look at the vendor's page before you pay.*
+
 *The complete guide for Indian creators, freelancers, and businesses*
 
 ---
@@ -73,8 +75,8 @@ Both generate images in seconds. Midjourney's plans include monthly "Fast GPU ho
 | Plan | USD | Approx. INR/month |
 |---|---|---|
 | Free (limited via Copilot/Bing) | $0 | ₹0 |
-| ChatGPT Plus | $20 | ~₹1,700–1,800 |
-| ChatGPT Pro | $200 | ~₹17,000+ |
+| ChatGPT Plus | billed in rupees | ₹1,999 |
+| ChatGPT Pro | billed in rupees | from ₹10,699 |
 
 **Key advantage:** You can generate DALL-E images **completely free** through Microsoft Copilot or Bing Image Creator — perfect for testing before paying.
 
